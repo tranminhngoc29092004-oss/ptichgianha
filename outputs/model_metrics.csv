@@ -1,0 +1,2 @@
+train_size,test_size,model,mae,rmse,numeric_features,categorical_features,encoded_categorical_features,transformed_features,target_skew_before_log,target_skew_after_log
+1168,292,LinearRegression on log1p(SalePrice),16970.2,25418.78,36,43,249,285,1.8829,0.1213

@@ -1,0 +1,48 @@
+HOUSE PRICE DATASET DESCRIPTION
+
+1. Nguon du lieu
+- Bo du lieu duoc su dung cho bai toan du doan gia nha.
+- Tap du lieu goc la House Prices - Advanced Regression Techniques tu Kaggle.
+
+2. Cac file trong thu muc dataset
+
+- train.csv
+  Day la tap du lieu chinh duoc su dung de phan tich va huan luyen mo hinh.
+  File chua cac dac trung mo ta ngoi nha va cot muc tieu SalePrice.
+
+- test.csv
+  Day la tap du lieu test goc cua Kaggle.
+  File nay khong chua cot SalePrice, thuong duoc dung de du doan khi muon nop ket qua len he thong.
+  Trong project hien tai, file nay duoc giu lai de tham khao cau truc du lieu.
+
+- train_cleaned.csv
+  Day la file du lieu da qua lam sach tu mot buoc thu nghiem truoc do.
+  File nay khong phai dau vao chinh cua workflow hien tai.
+  Workflow chinh doc du lieu tu train.csv va thuc hien tien xu ly trong pipeline.
+
+3. Tom tat bo du lieu train.csv
+
+- So dong: 1460
+- So cot ban dau: 81
+- Cot muc tieu: SalePrice
+- Sau khi bo cot Id, du lieu con 80 cot
+- So dac trung dau vao sau khi bo Id: 79
+- So bien so: 36
+- So bien phan loai: 43
+
+4. Noi dung phan tich trong project
+
+Project hien tai thuc hien cac noi dung sau:
+- xu ly du lieu thieu
+- phan tich moi quan he giua SalePrice va cac yeu to anh huong
+- truc quan hoa scatter plot va heatmap
+- xay dung mo hinh hoi quy du doan gia nha
+- danh gia mo hinh bang MAE va RMSE
+
+5. Duong dan du lieu duoc su dung trong code
+
+- dataset/train.csv
+- dataset/test.csv
+
+File cau hinh du lieu chinh nam tai:
+- src/house_price/config.py
